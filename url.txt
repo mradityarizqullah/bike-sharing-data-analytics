@@ -1,1 +1,1 @@
-https://bike-sharing-data-analytics-egruzem5nihjvja73vfazj.streamlit.app
+https://bike-sharing-data-analytics-i6x7uazti3dhldfgjvjmbx.streamlit.app
